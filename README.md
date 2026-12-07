@@ -1,6 +1,5 @@
 <figure>
   <img src="2026-12-07_14-01-51.png" alt="" width="600">
-  <figcaption>Поле 10×10 из шестиугольников</figcaption>
 </figure>
 
 ## Поле
